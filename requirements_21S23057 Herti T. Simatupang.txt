@@ -1,0 +1,22 @@
+# Core scientific, ML, and deep learning dependencies
+numpy==2.5.3
+pandas==3.0.5
+scipy>=1.14.0  # pin to exact version from `pip freeze` if needed
+scikit-learn==1.9.1
+torch==2.16.0
+joblib>=1.4.0  # pin to exact version from `pip freeze` if needed
+
+# Visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Notebook & execution environment
+jupyter
+nbformat
+nbconvert
+ipykernel
+
+# Optional: report & dashboard generation tools
+reportlab
+openpyxl
+Pillow
